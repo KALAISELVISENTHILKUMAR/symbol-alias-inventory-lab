@@ -1,0 +1,163 @@
+{
+  "locations": [
+    {
+      "baseline": {
+        "abi_assertions": [
+          "c"
+        ],
+        "anchors": [
+          "banner_routine"
+        ],
+        "eligible": true,
+        "name_inventory": [
+          "banner",
+          "display_banner"
+        ],
+        "reporters": [
+          "fixture-debugmap",
+          "fixture-exports",
+          "fixture-linker"
+        ]
+      },
+      "candidate": {
+        "abi_assertions": [
+          "stdcall"
+        ],
+        "anchors": [
+          "banner_routine"
+        ],
+        "eligible": true,
+        "name_inventory": [
+          "banner_v2",
+          "display_banner"
+        ],
+        "reporters": [
+          "fixture-debugmap",
+          "fixture-exports",
+          "fixture-linker"
+        ]
+      },
+      "changes": [
+        {
+          "added": [
+            "banner_v2"
+          ],
+          "kind": "name-observation-change",
+          "removed": [
+            "banner"
+          ]
+        },
+        {
+          "baseline": [
+            "c"
+          ],
+          "candidate": [
+            "stdcall"
+          ],
+          "kind": "abi-assertion-change"
+        }
+      ],
+      "offset": "0x10",
+      "reason": "Same relative location corroborated by consistent anchor assertions.",
+      "section": "text",
+      "status": "correlated"
+    },
+    {
+      "baseline": {
+        "abi_assertions": [
+          "c"
+        ],
+        "anchors": [
+          "first_helper"
+        ],
+        "eligible": true,
+        "name_inventory": [
+          "evaluate"
+        ],
+        "reporters": [
+          "fixture-exports",
+          "fixture-linker"
+        ]
+      },
+      "candidate": {
+        "abi_assertions": [
+          "c"
+        ],
+        "anchors": [
+          "first_helper",
+          "second_helper"
+        ],
+        "eligible": false,
+        "name_inventory": [
+          "evaluate"
+        ],
+        "reporters": [
+          "fixture-exports",
+          "fixture-linker"
+        ]
+      },
+      "changes": [],
+      "offset": "0x20",
+      "reason": "Requires two reporting tools, a single logical anchor and no conflicting ABI per snapshot.",
+      "section": "text",
+      "status": "ambiguous"
+    },
+    {
+      "baseline": null,
+      "candidate": {
+        "abi_assertions": [],
+        "anchors": [
+          "candidate_only"
+        ],
+        "eligible": false,
+        "name_inventory": [],
+        "reporters": [
+          "fixture-debugmap"
+        ]
+      },
+      "changes": [],
+      "offset": "0x30",
+      "reason": "No claim at the same section-relative offset in the other layout.",
+      "section": "text",
+      "status": "unpaired"
+    },
+    {
+      "baseline": {
+        "abi_assertions": [
+          "c"
+        ],
+        "anchors": [
+          "caption_routine"
+        ],
+        "eligible": false,
+        "name_inventory": [
+          "caption"
+        ],
+        "reporters": [
+          "fixture-linker"
+        ]
+      },
+      "candidate": {
+        "abi_assertions": [
+          "c"
+        ],
+        "anchors": [
+          "caption_routine"
+        ],
+        "eligible": false,
+        "name_inventory": [
+          "caption"
+        ],
+        "reporters": [
+          "fixture-linker"
+        ]
+      },
+      "changes": [],
+      "offset": "0x40",
+      "reason": "Requires two reporting tools, a single logical anchor and no conflicting ABI per snapshot.",
+      "section": "text",
+      "status": "ambiguous"
+    }
+  ],
+  "schema": 1
+}

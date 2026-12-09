@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "baseline": {
+    "layout": {
+      "text": {
+        "origin": "0x401000",
+        "length": "0x100"
+      }
+    },
+    "reports": [
+      {
+        "tool": "fixture-linker",
+        "symbols": [
+          {
+            "address": "0x401010",
+            "name": "banner",
+            "abi": "c",
+            "anchor": "banner_routine"
+          },
+          {
+            "address": "0x401020",
+            "name": "evaluate",
+            "abi": "c",
+            "anchor": "first_helper"
+          },
+          {
+            "address": "0x401040",
+            "name": "caption",
+            "abi": "c",
+            "anchor": "caption_routine"
+          }
+        ]
+      },
+      {
+        "tool": "fixture-exports",
+        "symbols": [
+          {
+            "address": "0x401010",
+            "name": "display_banner",
+            "abi": "unknown",
+            "anchor": "banner_routine"
+          },
+          {
+            "address": "0x401020",
+            "name": null,
+            "abi": "c",
+            "anchor": "first_helper"
+          }
+        ]
+      },
+      {
+        "tool": "fixture-debugmap",
+        "symbols": [
+          {
+            "address": "0x401010",
+            "name": null,
+            "abi": "unknown",
+            "anchor": "banner_routine"
+          }
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "layout": {
+      "text": {
+        "origin": "0x701000",
+        "length": "0x100"
+      }
+    },
+    "reports": [
+      {
+        "tool": "fixture-linker",
+        "symbols": [
+          {
+            "address": "0x701010",
+            "name": "banner_v2",
+            "abi": "stdcall",
+            "anchor": "banner_routine"
+          },
+          {
+            "address": "0x701020",
+            "name": "evaluate",
+            "abi": "c",
+            "anchor": "first_helper"
+          },
+          {
+            "address": "0x701040",
+            "name": "caption",
+            "abi": "c",
+            "anchor": "caption_routine"
+          }
+        ]
+      },
+      {
+        "tool": "fixture-exports",
+        "symbols": [
+          {
+            "address": "0x701010",
+            "name": "display_banner",
+            "abi": "unknown",
+            "anchor": "banner_routine"
+          },
+          {
+            "address": "0x701020",
+            "name": null,
+            "abi": "c",
+            "anchor": "second_helper"
+          }
+        ]
+      },
+      {
+        "tool": "fixture-debugmap",
+        "symbols": [
+          {
+            "address": "0x701010",
+            "name": null,
+            "abi": "unknown",
+            "anchor": "banner_routine"
+          },
+          {
+            "address": "0x701030",
+            "name": null,
+            "abi": "unknown",
+            "anchor": "candidate_only"
+          }
+        ]
+      }
+    ]
+  }
+}
